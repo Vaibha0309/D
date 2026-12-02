@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FBEFEA">
+<meta name="description" content="अनुष्का दहातोंडे — डिजिटल परिचय पत्र | Anushka Dahatonde — Digital wedding profile">
+<meta property="og:title" content="अनुष्का दहातोंडे | Wedding Profile"><meta property="og:image" content="assets/hero.jpg">
+<title>अनुष्का दहातोंडे | Wedding Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Mukta:wght@400;500;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><div class="bar"></div>
+<a class="brand" href="#top"><b>अ</b><span id="brand"></span></a>
+<nav id="nav"><a href="#profile" data-t="nav1"></a><a href="#gallery" data-t="nav6"></a><a href="#kundali" data-t="nav2"></a><a href="#family" data-t="nav3"></a><a href="#relatives" data-t="nav4"></a><a href="#contact" data-t="nav5"></a></nav>
+<div class="lang"><button data-l="0">मराठी</button><button data-l="1">EN</button></div></header>
+<main id="top">
+<section class="hero">
+<div class="hero-in"><div class="hero-text"><p class="inv" data-t="inv"></p>
+<h1><small data-t="kumari"></small><span data-t="name"></span></h1><p class="sur" data-t="sur"></p><p class="sub" data-t="sub"></p>
+<div class="acts"><a class="btn pri" id="callTop"></a><a class="btn" href="assets/biodata.pdf" download data-t="pdf"></a></div></div>
+<div class="arch"><img src="assets/hero.jpg" alt="Anushka Dahatonde"></div></div>
+<ul class="ribbon" id="ribbon"></ul></section>
+<section id="profile" class="sec"><h2 data-t="h1"></h2><div class="two"><div class="birth" id="birth"></div><div class="grid" id="details"></div></div></section>
+<section id="gallery" class="sec"><h2 data-t="h6"></h2><div class="gal" id="gal"></div></section>
+<section id="kundali" class="sec dark"><h2 data-t="h2"></h2><div id="kh" class="kh"></div><div class="kgrid" id="kgrid"></div><button class="btn gold" id="copyK"></button></section>
+<section id="family" class="sec"><h2 data-t="h3"></h2><h3 data-t="parents"></h3><div class="pgrid" id="parents"></div><h3 data-t="sibs"></h3><div class="sgrid" id="sibs"></div></section>
+<section id="relatives" class="sec tint"><h2 data-t="h4"></h2><div class="tabs" id="tabs" role="tablist"></div><div class="rgrid" id="rel"></div>
+<div class="sn"><h3 data-t="sn"></h3><p data-t="snLead"></p><input id="snIn" autocomplete="off"><p id="snOut" aria-live="polite"></p><div class="chips" id="chips"></div></div></section>
+<section id="contact" class="sec contact"><h2 data-t="h5"></h2>
+<div class="cgrid"><div class="ccard"><h3 data-t="fam"></h3><p class="who" id="who"></p>
+<div class="acts"><a class="btn pri" id="callB"></a><a class="btn" id="waB" target="_blank" rel="noopener" data-t="wa"></a><button class="btn" id="vcB" data-t="vc"></button></div>
+<div class="acts"><button class="btn" id="shB" data-t="share"></button><button class="btn" onclick="print()" data-t="print"></button></div></div>
+</div>
+<p class="addr"><b data-t="addr"></b> <span id="addr"></span> <a id="mapB" target="_blank" rel="noopener" data-t="map"></a></p><p class="fine" data-t="note"></p></section></main>
+<div class="mbar" id="mbar"><a id="callM"></a><a id="waM" target="_blank" rel="noopener" data-t="wa"></a></div>
+<dialog id="lb"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">‹</button><img alt=""><button class="nx" aria-label="Next">›</button></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
